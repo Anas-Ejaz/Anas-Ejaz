@@ -69,7 +69,6 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
         <a href="https://github.com/Anas-Ejaz/SmartInterviewAi"><img src="./btn-github.png" alt="GitHub Repository" height="40" /></a>
       </p>
     </td>
-
     <td width="50%" valign="top">
       <a href="https://github.com/Anas-Ejaz/Online-Code-Judge-Platform">
         <img src="./project-code-judge.jpg" alt="AI Code Judge project cover" width="100%" />
@@ -88,7 +87,6 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
       </p>
     </td>
   </tr>
-
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Anas-Ejaz/RC3_Web_Dev">
@@ -107,7 +105,6 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
         <a href="https://github.com/Anas-Ejaz/RC3_Web_Dev#readme"><img src="./btn-docs.png" alt="Read Documentation" height="40" /></a>
       </p>
     </td>
-
     <td width="50%" valign="top">
       <a href="https://github.com/Anas-Ejaz/WebTech-AI">
         <img src="./project-webtech-ai.jpg" alt="WebTech AI project cover" width="100%" />
@@ -126,7 +123,6 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
       </p>
     </td>
   </tr>
-
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Anas-Ejaz/Lumora-Hotel-Mobile-App">
@@ -144,7 +140,6 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
         <a href="https://github.com/Anas-Ejaz/Lumora-Hotel-Mobile-App/tree/main/lib"><img src="./btn-code.png" alt="View App Code" height="40" /></a>
       </p>
     </td>
-
     <td width="50%" valign="top">
       <a href="https://github.com/Anas-Ejaz/Veloce-Automotive">
         <img src="./project-veloce.jpg" alt="Veloce Automotive project cover" width="100%" />
