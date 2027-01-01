@@ -11,22 +11,13 @@
 
 </div>
 
-<p align="center">
-  <a href="#featured-projects"><strong>🚀 Featured Projects</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#core-stack"><strong>🧠 Core Stack</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#activity"><strong>📈 Activity</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#connect"><strong>🤝 Connect</strong></a>
-</p>
 
 <details>
 <summary><strong>📖 Read more about me and what I build</strong> <em>(click to expand)</em></summary>
 
 I am a software engineer and Computer Science student who loves building **AI-powered products**, **full-stack web applications**, and **mobile experiences** that handle real workflows. I enjoy taking ideas from architecture and APIs to polished interfaces, databases, testing, and deployment.
 
-Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInterviewAi)**, an adaptive mock-interview platform; **[AI Code Judge](https://github.com/Anas-Ejaz/Online-Code-Judge-Platform)**, a containerized coding assessment system; and **[Talent Intelligence](https://github.com/Anas-Ejaz/RC3_Web_Dev)**, an evidence-checked AI recruitment platform. I also build Flutter apps, Java desktop systems, and business web experiences through **[Techbeeez](https://techbeeez.com)**.
+Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInterviewAi)**, an adaptive mock-interview platform; **[AI Code Judge](https://github.com/Anas-Ejaz/Online-Code-Judge-Platform)**, a containerized coding assessment system; and **[Talent Intelligence](https://github.com/Anas-Ejaz/RC3_Web_Dev)**, an evidence-checked AI recruitment platform. I also build car-rental platforms, Flutter apps, Java desktop systems, and business web experiences through **[Techbeeez](https://techbeeez.com)**.
 
 <br />
 
@@ -54,6 +45,44 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
 <br />
 
 ## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Anas-Ejaz/MERN-Car-Rental-App">
+        <img src="./project-mern-car-rental.jpg" alt="MERN Car Rental project cover" width="100%" />
+      </a>
+      <br /><br />
+      <h3>MERN Car Rental</h3>
+      <p>
+        Car rental web application with a React/CSS interface, cinematic vehicle showcase,
+        booking-focused pages, reusable components, and a Vercel deployment configuration.
+      </p>
+      <p>
+        <a href="https://github.com/Anas-Ejaz/MERN-Car-Rental-App"><img src="./btn-github.png" alt="GitHub Repository" height="40" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Anas-Ejaz/Veloce-Automotive">
+        <img src="./project-veloce.jpg" alt="Veloce Automotive project cover" width="100%" />
+      </a>
+      <br /><br />
+      <h3>Veloce Automotive</h3>
+      <p>
+        Automotive product suite featuring a JavaScript car-rental/showroom website and a Flutter
+        automotive app with vehicle browsing, charts, local SQLite storage, Provider state management,
+        GoRouter navigation, and Firebase services.
+      </p>
+      <p>
+        <a href="https://github.com/Anas-Ejaz/Veloce-Automotive"><img src="./btn-web.png" alt="Website Repository" height="40" /></a>
+        &nbsp;
+        <a href="https://github.com/Anas-Ejaz/VeloceApp"><img src="./btn-app.png" alt="Mobile App Repository" height="40" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br /><br />
 
 <table>
   <tr>
@@ -156,20 +185,17 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Anas-Ejaz/Veloce-Automotive">
-        <img src="./project-veloce.jpg" alt="Veloce Automotive project cover" width="100%" />
+      <a href="https://github.com/Anas-Ejaz/Car-Rental-JavaOOP">
+        <img src="./project-java-car-rental.jpg" alt="Car Rental JavaOOP project cover" width="100%" />
       </a>
       <br /><br />
-      <h3>Veloce Automotive</h3>
+      <h3>Car Rental JavaOOP</h3>
       <p>
-        Automotive product suite featuring a JavaScript car-rental/showroom website and a Flutter
-        automotive app with vehicle browsing, charts, local SQLite storage, Provider state management,
-        GoRouter navigation, and Firebase services.
+        Object-oriented car rental management system with local database connectivity,
+        desktop screens, and rental workflow logic built as a Semester 2 Java project.
       </p>
       <p>
-        <a href="https://github.com/Anas-Ejaz/Veloce-Automotive"><img src="./btn-web.png" alt="Website Repository" height="40" /></a>
-        &nbsp;
-        <a href="https://github.com/Anas-Ejaz/VeloceApp"><img src="./btn-app.png" alt="Mobile App Repository" height="40" /></a>
+        <a href="https://github.com/Anas-Ejaz/Car-Rental-JavaOOP"><img src="./btn-github.png" alt="GitHub Repository" height="40" /></a>
       </p>
     </td>
   </tr>
@@ -229,20 +255,24 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
 ## More From the Lab
 
 <details>
-<summary><strong>📂 Open the full project library</strong></summary>
+<summary><strong>📂 Open the complete public repository library</strong></summary>
 
 <br />
 
+All remaining public repositories are listed here. The main car-rental, AI, web, and mobile builds are highlighted above.
+
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [Anas-Ejaz](https://github.com/Anas-Ejaz/Anas-Ejaz) | This profile README repository: interactive layout, custom project covers, buttons, badges, and profile assets. | Markdown, HTML, Python-generated visuals |
 | [ServicesApp](https://github.com/Anas-Ejaz/ServicesApp) | Service-marketplace and jobs backend with customers/workers, wallet and points, reviews, scheduling, commissions, admin tools, and notifications. | Python, FastAPI, SQLAlchemy, PostgreSQL, Docker |
+| [PawPal-Java-App](https://github.com/Anas-Ejaz/PawPal-Java-App) | Desktop pet-care and veterinary management system with appointments, pets, owners, doctors, medical notes, chat, reports, and role-based flows. | Java, Swing, MySQL, Maven |
 | [Rahgeer](https://github.com/Anas-Ejaz/Rahgeer) | Tour and travel guide mobile app with maps, guide cards, routing, state management, and reusable travel UI components. | Flutter, Dart, Riverpod, GoRouter, flutter_map |
-| [PawPal Java App](https://github.com/Anas-Ejaz/PawPal-Java-App) | Desktop pet-care and veterinary management system with appointments, pets, owners, doctors, medical notes, chat, reports, and role-based flows. | Java, Swing, MySQL, Maven |
-| [Aurora-OS](https://github.com/Anas-Ejaz/Aurora-OS) | Java desktop interface/OS-style UI experiment with custom visual assets. | Java |
-| [VeloceApp](https://github.com/Anas-Ejaz/VeloceApp) | Premium automotive subscription/showroom mobile app with charts, local storage, animations, and Firebase support. | Flutter, Dart, Provider, SQLite |
-| [EliteCollection](https://github.com/Anas-Ejaz/EliteCollection) | Product/collection web showcase connected to a Webflow design. | TypeScript, Webflow |
-| [aidsd-ci-lab](https://github.com/Anas-Ejaz/aidsd-ci-lab) | Python lab and continuous-integration practice work. | Python |
-| [GP Assignment BSCS 5A](https://github.com/Anas-Ejaz/GP_Assignment_BSCS_5A) | Forked academic assignment repository. | Coursework |
+| [VeloceApp](https://github.com/Anas-Ejaz/VeloceApp) | Premium automotive subscription/showroom mobile app with charts, local storage, animations, Provider, and Firebase support. | Flutter, Dart, Provider, SQLite, Firebase |
+| [Aurora-OS](https://github.com/Anas-Ejaz/Aurora-OS) | Java desktop interface / OS-style UI experiment with custom visual assets. | Java |
+| [EliteCollection](https://github.com/Anas-Ejaz/EliteCollection) | Product and collection web showcase connected to a Webflow design. | TypeScript, Webflow |
+| [EMart-CPP-DSA](https://github.com/Anas-Ejaz/EMart-CPP-DSA) | E-Mart desktop shopping application built with C++, FLTK, and data-structure concepts for a Riphah course project. | C++, FLTK, DSA |
+| [aidsd-ci-lab](https://github.com/Anas-Ejaz/aidsd-ci-lab) | Python lab and continuous-integration practice repository. | Python, CI |
+| [GP_Assignment_BSCS_5A](https://github.com/Anas-Ejaz/GP_Assignment_BSCS_5A) | Forked BSCS semester assignment repository. | Coursework |
 
 </details>
 
