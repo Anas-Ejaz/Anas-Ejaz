@@ -56,9 +56,11 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
       <h3>MERN Car Rental</h3>
       <p>
         Car rental web application with a React/CSS interface, cinematic vehicle showcase,
-        booking-focused pages, reusable components, and a Vercel deployment configuration.
+        booking-focused pages, reusable components, and a live Vercel deployment.
       </p>
       <p>
+        <a href="https://carrent-mern.vercel.app/"><img src="./btn-live.png" alt="Live Website" height="40" /></a>
+        &nbsp;
         <a href="https://github.com/Anas-Ejaz/MERN-Car-Rental-App"><img src="./btn-github.png" alt="GitHub Repository" height="40" /></a>
       </p>
     </td>
