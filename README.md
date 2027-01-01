@@ -57,7 +57,7 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="48%" valign="top">
       <a href="https://github.com/Anas-Ejaz/SmartInterviewAi">
         <img src="./project-interviewiq.jpg" alt="InterviewIQ AI project cover" width="100%" />
       </a>
@@ -74,7 +74,8 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
         <a href="https://github.com/Anas-Ejaz/SmartInterviewAi"><img src="./btn-github.png" alt="GitHub Repository" height="40" /></a>
       </p>
     </td>
-    <td width="50%" valign="top">
+    <td width="28" valign="top"></td>
+    <td width="48%" valign="top">
       <a href="https://github.com/Anas-Ejaz/Online-Code-Judge-Platform">
         <img src="./project-code-judge.jpg" alt="AI Code Judge project cover" width="100%" />
       </a>
@@ -93,10 +94,10 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
     </td>
   </tr>
   <tr>
-    <td colspan="2"><br /><br /></td>
+    <td colspan="3"><br /><br /></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="48%" valign="top">
       <a href="https://github.com/Anas-Ejaz/RC3_Web_Dev">
         <img src="./project-talent-intelligence.jpg" alt="Talent Intelligence platform cover" width="100%" />
       </a>
@@ -113,7 +114,8 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
         <a href="https://github.com/Anas-Ejaz/RC3_Web_Dev#readme"><img src="./btn-docs.png" alt="Read Documentation" height="40" /></a>
       </p>
     </td>
-    <td width="50%" valign="top">
+    <td width="28" valign="top"></td>
+    <td width="48%" valign="top">
       <a href="https://github.com/Anas-Ejaz/WebTech-AI">
         <img src="./project-webtech-ai.jpg" alt="WebTech AI project cover" width="100%" />
       </a>
@@ -132,10 +134,10 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
     </td>
   </tr>
   <tr>
-    <td colspan="2"><br /><br /></td>
+    <td colspan="3"><br /><br /></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="48%" valign="top">
       <a href="https://github.com/Anas-Ejaz/Lumora-Hotel-Mobile-App">
         <img src="./project-lumora-hotel.jpg" alt="Lumora Hotel mobile app cover" width="100%" />
       </a>
@@ -151,7 +153,8 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
         <a href="https://github.com/Anas-Ejaz/Lumora-Hotel-Mobile-App/tree/main/lib"><img src="./btn-code.png" alt="View App Code" height="40" /></a>
       </p>
     </td>
-    <td width="50%" valign="top">
+    <td width="28" valign="top"></td>
+    <td width="48%" valign="top">
       <a href="https://github.com/Anas-Ejaz/Veloce-Automotive">
         <img src="./project-veloce.jpg" alt="Veloce Automotive project cover" width="100%" />
       </a>
