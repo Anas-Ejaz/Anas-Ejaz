@@ -21,6 +21,9 @@
   <a href="#connect"><strong>🤝 Connect</strong></a>
 </p>
 
+<details>
+<summary><strong>📖 Read more about me and what I build</strong> <em>(click to expand)</em></summary>
+
 I am a software engineer and Computer Science student who loves building **AI-powered products**, **full-stack web applications**, and **mobile experiences** that handle real workflows. I enjoy taking ideas from architecture and APIs to polished interfaces, databases, testing, and deployment.
 
 Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInterviewAi)**, an adaptive mock-interview platform; **[AI Code Judge](https://github.com/Anas-Ejaz/Online-Code-Judge-Platform)**, a containerized coding assessment system; and **[Talent Intelligence](https://github.com/Anas-Ejaz/RC3_Web_Dev)**, an evidence-checked AI recruitment platform. I also build Flutter apps, Java desktop systems, and business web experiences through **[Techbeeez](https://techbeeez.com)**.
@@ -45,6 +48,8 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
     </td>
   </tr>
 </table>
+
+</details>
 
 <br />
 
@@ -88,6 +93,9 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
     </td>
   </tr>
   <tr>
+    <td colspan="2"><br /><br /></td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Anas-Ejaz/RC3_Web_Dev">
         <img src="./project-talent-intelligence.jpg" alt="Talent Intelligence platform cover" width="100%" />
@@ -122,6 +130,9 @@ Right now I am building **[InterviewIQ AI](https://github.com/Anas-Ejaz/SmartInt
         <a href="https://github.com/Anas-Ejaz/WebTech-AI/blob/main/WEBTECH_AI_DEVELOPMENT_ROADMAP.md"><img src="./btn-docs.png" alt="Development Roadmap" height="40" /></a>
       </p>
     </td>
+  </tr>
+  <tr>
+    <td colspan="2"><br /><br /></td>
   </tr>
   <tr>
     <td width="50%" valign="top">
